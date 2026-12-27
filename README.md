@@ -2,6 +2,12 @@
 
 StudyFlow is a responsive web application for organising university assignments and project deadlines. Students can create, edit, search, filter, complete and delete tasks, with a dashboard showing workload totals and overdue work.
 
+## Live application
+
+**[Open StudyFlow](https://studyflow-9n63.onrender.com)**
+
+The application is hosted on Render. The free instance may take a little time to wake up after inactivity.
+
 ## Features
 - Responsive browser interface with dashboard statistics.
 - Create, read, update, complete and delete assignments.
@@ -85,7 +91,7 @@ docs/             architecture and testing notes
 This is a suggested split, not a claim about completed individual contributions. Update it to match the work each person actually completes. Each member should make their own commits and participate in a reviewed pull request so the repository shows genuine collaboration.
 
 ## Deployment
-The application reads the port and database connection from environment variables (`PORT`, `SPRING_DATASOURCE_URL`, `SPRING_DATASOURCE_USERNAME`, `SPRING_DATASOURCE_PASSWORD`). For public deployment, use a Java 17 runtime or the included Dockerfile and attach a persistent PostgreSQL database. Add a public deployment URL here only after it has been deployed and verified.
+The live application is available at **https://studyflow-9n63.onrender.com**. It is deployed on Render and uses environment-based database configuration. The free Render instance may sleep after inactivity, so the first request can take longer to respond.
 
 ## Practical defence
 Both team members should run the application, test the API, review the source code and be able to explain the controller-service-repository structure, entity, validation, database configuration and frontend API calls. Do not claim a contribution, test or deployment that was not actually completed.
